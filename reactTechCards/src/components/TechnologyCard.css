@@ -1,0 +1,56 @@
+.card__title {
+    font-size: x-large;
+    font-weight: 700;
+}
+
+.card__description {
+    font-weight: 600;
+}
+.card-completed {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-shadow: 0 0 15px 5px rgb(0, 255, 0);
+    height: 45vh;
+    width: 15vw;
+    justify-content: center;
+    color: white;
+    transition: 0.7s;
+
+}
+
+.card-in-progress {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-shadow: 0 0 15px 5px rgb(255, 221, 0);
+    height: 45vh;
+    width: 15vw;
+    justify-content: center;
+    color: white;
+    transition: 0.7s;
+}
+
+.card-not-started {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-shadow: 0 0 15px 5px rgb(255, 0, 38);
+    height: 45vh;
+    width: 15vw;
+    justify-content: center;
+    color: white;
+    transition: 0.7s;
+}
+
+.card-completed:hover {
+    transform: scale(1.10);
+}
+
+.card-not-started:hover {
+    transform: scale(1.10);
+}
+
+.card-in-progress:hover {
+    transform: scale(1.10);
+}
